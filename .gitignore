@@ -1,0 +1,10 @@
+/runs/
+/output/
+/local/
+/.julia/
+/logs/
+/Manifest.toml
+/scripts/miyabi/
+*.jl.cov
+*.jl.mem
+__pycache__/

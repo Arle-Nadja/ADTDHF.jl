@@ -1,0 +1,60 @@
+# SLy4 oxygen-on-oxygen collision with an isolated Coulomb potential.
+schema_version = 1
+boundary_policy = "warn"
+system = "16O+16O"
+profile = "reference_minimal"
+grid_shape = [96,96,96]
+hf_grid_shape = [40,40,40]
+spacings_fm = [0.6,0.6,0.6]
+spatial_derivative = "finite_difference"
+finite_difference_order = 8
+coulomb_kernel = "truncated_spectral_1_over_r"
+hbar_c_mev_fm = 197.3269804
+initial_separation_fm = 16.8
+oscillator_width_fm = 1.7
+preconditioner_shift_mev = 100.0
+dt_fm_c = 0.05
+duration_fm_c = 400.0
+observation_interval_fm_c = 1.0
+frame_interval_fm_c = 2.0
+log_interval_fm_c = 10.0
+edge_cells = 4
+maximum_edge_fraction = 0.001
+maximum_energy_drift_per_particle_mev = 0.001
+maximum_particle_number_drift = 0.00001
+maximum_gram_error = 0.00001
+maximum_initial_ecm_difference_mev = 0.2
+maximum_hf_edge_fraction = 0.000001
+action_absolute_tolerance = 2e-9
+action_relative_tolerance = 2e-9
+
+# Choose ad, manual or compare. Filenames are relative to this input.
+[calculation]
+method = "ad"
+parameters = "sly4.toml"
+coulomb = "coulomb.toml"
+collision_case = "inelastic"
+
+[cases.inelastic]
+ecm_mev = 100.0
+impact_parameter_fm = 2.0
+description = "SLy4 adaptation of the Sky3D 16O+16O collision example; outcome to be measured"
+
+[cases.central]
+ecm_mev = 34.0
+impact_parameter_fm = 0.0
+description = "Lower-energy central collision; capture/fusion is not predetermined"
+
+[solver]
+residual_tolerance_mev = 0.0001
+gram_tolerance = 5e-11
+density_relative_tolerance = 1e-7
+energy_change_per_particle_mev = 1e-8
+initial_step = 0.8
+maximum_step = 4.0
+minimum_step = 1e-9
+armijo = 1e-4
+maximum_iterations = 4000
+maximum_backtracks = 24
+stable_iterations = 3
+orthogonality_polish = true

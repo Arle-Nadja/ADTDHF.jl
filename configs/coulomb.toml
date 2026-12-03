@@ -1,0 +1,9 @@
+# CODATA 2022 alpha, with exact SI h, c and elementary-charge conversion.
+fine_structure_constant = 0.0072973525643
+planck_constant_joule_second = 6.62607015e-34
+speed_of_light_metre_second = 299792458.0
+electron_volt_joule = 1.602176634e-19
+exchange = "unpolarized_Slater"
+boundary = "isolated_free_space"
+kernel = "source_cell_average_1_over_r"
+charge_constant_source = "https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf"

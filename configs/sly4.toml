@@ -1,0 +1,15 @@
+name = "SLy4"
+# Parameter values from HFBRAD Table 1 and the Sky3D SLy4 force table.
+t0 = -2488.913
+t1 = 486.818
+t2 = -546.395
+t3 = 13777.0
+x0 = 0.834
+x1 = -0.344
+x2 = -1.0
+x3 = 1.354
+alpha_numerator = 1
+alpha_denominator = 6
+W0 = 123.0
+# Sky3D SLy4's hbar^2/(2m) values, with the c.m. multiplier disabled here.
+kinetic_coefficients_mev_fm2 = [20.7355298, 20.7355298]

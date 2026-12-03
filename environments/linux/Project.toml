@@ -1,0 +1,12 @@
+[deps]
+CUDA = "052768ef-5323-5732-b1bb-66c8b64840ba"
+Enzyme = "7da242da-08ed-463a-9acd-ee780be4f1d9"
+GPUCompiler = "61eb1bfa-7361-4325-ad38-22787b887f55"
+LLVM = "929cbde3-209d-540e-8aea-75f648917ca0"
+
+[compat]
+CUDA = "=6.2.2"
+Enzyme = "=0.13.211"
+GPUCompiler = "=1.23.0"
+LLVM = "=9.13.1"
+julia = "=1.13.2"

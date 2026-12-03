@@ -1,0 +1,55 @@
+spatial_derivative = "finite_difference"
+finite_difference_order = 8
+oscillator_width_fm = 2.0
+preconditioner_shift_mev = 100.0
+refined_residual_tolerance_mev = 1e-5
+refinement_energy_per_particle_tolerance_mev = 1e-6
+refinement_radius_tolerance_fm = 1e-4
+nucleus = "48Ca"
+neutrons = 28
+protons = 20
+profile = "reference_minimal"
+grid_shape = [48,48,48]
+spacings_fm = [0.6,0.6,0.6]
+occupations = [1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]
+species = [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2]
+coulomb_kernel = "truncated_spectral_1_over_r"
+hbar_c_mev_fm = 197.3269804
+kick_strengths_fm_minus1 = [0.001]
+duration_fm_c = 2000.0
+time_steps_fm_c = [0.05]
+observation_interval_fm_c = 1.0
+maximum_energy_drift_per_particle_mev = 1e-5
+maximum_particle_number_drift = 1e-8
+maximum_gram_error = 1e-8
+maximum_center_change_fm = 1e-5
+maximum_edge_particle_fraction = 1e-5
+minimum_response_signal_fm = 1e-6
+
+# method controls the control and kick trajectories; hf_method prepares their common seed.
+[calculation]
+method = "ad"
+parameters = "sly4.toml"
+coulomb = "coulomb.toml"
+hf_method = "match"
+
+[spectrum]
+energy_min_mev = 0.0
+energy_max_mev = 60.0
+energy_step_mev = 0.1
+exponential_fwhm_mev = 1.0
+cosine_power = 6
+
+[solver]
+orthogonality_polish = true
+residual_tolerance_mev = 1e-4
+gram_tolerance = 5e-11
+density_relative_tolerance = 1e-7
+energy_change_per_particle_mev = 1e-8
+initial_step = 0.8
+maximum_step = 4.0
+minimum_step = 1e-9
+armijo = 1e-4
+maximum_iterations = 4000
+maximum_backtracks = 24
+stable_iterations = 3
